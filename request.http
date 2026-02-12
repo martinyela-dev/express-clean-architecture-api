@@ -1,0 +1,32 @@
+@baseUrl = http://localhost:3001
+
+# @name getNotes
+GET {{baseUrl}}/notes
+
+###
+# @name getNoteById
+GET {{baseUrl}}/notes/698ca85f68b48680cdbee5b0
+
+###
+# @name createNotes
+POST {{baseUrl}}/notes
+Content-Type: application/json
+
+{
+    "title": "Título de mi nota 2",
+    "content": "Texto de mi nota 2"
+}
+
+###
+# @name updateNotes
+PUT {{baseUrl}}/notes/698ca85f68b48680cdbee5b0
+Content-Type: application/json
+
+{
+    "title": "Título de mi nota editado",
+    "content": "Texto de mi nota editado"
+}
+
+###
+# @name deleteNotes
+DELETE {{baseUrl}}/notes/698ca9d368b48680cdbee5b2

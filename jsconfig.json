@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "module": "es2020",
+        "target": "es2020",
+        "moduleResolution": "node",
+        "checkJs": true
+    },
+    "include": [
+        "./"
+    ],
+    "exclude": ["node_modules"]
+}
